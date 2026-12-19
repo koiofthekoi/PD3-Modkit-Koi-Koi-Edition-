@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.1.3",
+	"FriendlyName": "PDTHMainThemeV1Replacement",
+	"Description": "Replaces base game's theme with that of PD:TH's Criminal Intent V1",
+	"Category": "Modding",
+	"CreatedBy": "Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/users/koikoi",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.3"
+		}
+	],
+	"EnabledByDefault": true,
+	"SemVersion": "2.1.3",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.3",
+	"ModPageURL": "https://modworkshop.net/mod/51487",
+	"ModAuthors": [
+		"Koi Koi"
+	],
+	"RequiredOnRemote": false
+}

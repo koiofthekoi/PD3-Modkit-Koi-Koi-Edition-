@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.2.1",
+	"FriendlyName": "BlopCompanion",
+	"Description": "Adds in a lil' companion named Blop",
+	"Category": "Modding",
+	"CreatedBy": "Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/user/koikoi",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.3"
+		}
+	],
+	"EnabledByDefault": true,
+	"SemVersion": "1.2.1",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.3",
+	"ModPageURL": "https://modworkshop.net/mod/59915",
+	"ModAuthors": [
+		"Koi Koi"
+	],
+	"RequiredOnRemote": false
+}

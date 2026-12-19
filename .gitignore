@@ -9127,4 +9127,6 @@ Binaries/Win64/EOSSDK-Win64-Shipping.dll
 *.jmap
 !Tools/**
 
-!Plugins/CrimeForge/Resources/*
+!Plugins/CrimeForge/Resources/*/home/koi/.wine/drive_c/PD3-Modkit/AssetRegistry.bin
+/home/koi/.wine/drive_c/PD3-Modkit/Content/DynamicClasses/PD3.jmap
+Tools/jmap_dumper

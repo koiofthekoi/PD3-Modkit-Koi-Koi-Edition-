@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.0.0",
+	"FriendlyName": "PMO (BMO Phone)",
+	"Description": "PMO? more like pissing me off-mo!",
+	"Category": "Modding",
+	"CreatedBy": "Sprin & Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/user/sprin",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.7"
+		}
+	],
+	"ModAuthors": [],
+	"ModPageURL": "https://modworkshop.net/mod/44354",
+	"EnabledByDefault": true,
+	"SemVersion": "2.0.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.7",
+	"RequiredOnRemote": false
+}

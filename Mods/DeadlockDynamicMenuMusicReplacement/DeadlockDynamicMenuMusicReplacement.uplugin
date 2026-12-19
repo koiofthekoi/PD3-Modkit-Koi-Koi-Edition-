@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Deadlock Hideout Menu Music (Dynamic Replacement)",
+	"Description": "Replaces menu music with DYNAMIC music from Deadlock's hideout",
+	"Category": "Modding",
+	"CreatedBy": "Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/mod/60416",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.7"
+		}
+	],
+	"ModAuthors": [],
+	"ModPageURL": "https://modworkshop.net/user/koikoi",
+	"EnabledByDefault": true,
+	"SemVersion": "1.0.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.7",
+	"RequiredOnRemote": false
+}

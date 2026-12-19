@@ -1,0 +1,2 @@
+/mnt/2ndssd/SteamLibrary/steamapps/common/PAYDAY3/
+/home/koi/.wine/drive_c/UE5_PD3/

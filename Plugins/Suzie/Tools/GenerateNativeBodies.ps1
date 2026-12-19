@@ -41,7 +41,7 @@ try {
         $lines.Add("#define SUZIE_POST_INITIALIZE(Class) static void ${prefix}_Callback_PostInitialize(FSuzieFunctionContext& Context)")
         $lines.Add("#define SUZIE_PROPERTY_CHANGED(Class, Property) static void ${prefix}_Callback_PropertyChanged_##Property(FSuzieFunctionContext& Context)")
         $lines.Add("#define SUZIE_REFRESH(Class) static void ${prefix}_Callback_Refresh(FSuzieFunctionContext& Context)")
-        $include = $file.FullName.Replace('\', '/')
+        $include = "../../NativeClasses/$relative"
         $lines.Add("#include `"$include`"")
         $lines.Add('#undef SUZIE_FUNCTION')
         $lines.Add('#undef SUZIE_CONSTRUCTOR')
