@@ -18,7 +18,7 @@
 		"IsLicenseeVersion": 0,
 		"IsPromotedBuild": 0,
 		"BranchName": "UE5",
-		"BuildId": "2f4119b1-e0ae-4d1f-8796-8b3ad5202380"
+		"BuildId": "e4f37f1e-01d1-4c2a-901c-707d4fa5f339"
 	},
 	"BuildProducts": [
 		{
@@ -4996,11 +4996,59 @@
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(ProjectDir)/Mods/AssaultBannerPlus/AssaultBannerPlus.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/BlopCompanion/BlopCompanion.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/ClearerSkillDescriptions/ClearerSkillDescriptions.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/DeadlockDynamicMenuMusicAddon/DeadlockDynamicMenuMusicAddon.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/DeadlockDynamicMenuMusicReplacement/DeadlockDynamicMenuMusicReplacement.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/FrankWestWinMusic/FrankWestWinMusic.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(ProjectDir)/Mods/JukeboxMod/JukeboxMod.uplugin",
 			"Type": "UFS"
 		},
 		{
+			"Path": "$(ProjectDir)/Mods/NadzGPT/NadzGPT.uplugin",
+			"Type": "UFS"
+		},
+		{
 			"Path": "$(ProjectDir)/Mods/PDML/PDML.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/PDTHMainThemeV1Replacement/PDTHMainThemeV1Replacement.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/PDTHMainThemeV1/PDTHMainThemeV1.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/PMOAlt/PMOAlt.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/PMO/PMO.uplugin",
+			"Type": "UFS"
+		},
+		{
+			"Path": "$(ProjectDir)/Mods/VALVePAYDAY/VALVePAYDAY.uplugin",
 			"Type": "UFS"
 		},
 		{
@@ -30858,6 +30906,7 @@
 		"AppleImageUtils",
 		"AppleMoviePlayer",
 		"ArchVisCharacter",
+		"AssaultBannerPlus",
 		"AssetManagerEditor",
 		"AssetTags",
 		"AudioCapture",
@@ -30871,6 +30920,7 @@
 		"BaseCharacterFXEditor",
 		"BinkMedia",
 		"BlendSpaceMotionAnalysis",
+		"BlopCompanion",
 		"BlueprintHeaderView",
 		"CLionSourceCodeAccess",
 		"CableComponent",
@@ -30885,6 +30935,7 @@
 		"ChaosVD",
 		"CharacterAI",
 		"ChunkDownloader",
+		"ClearerSkillDescriptions",
 		"CmdLinkServer",
 		"CodeLiteSourceCodeAccess",
 		"ColorGrading",
@@ -30906,6 +30957,8 @@
 		"DataValidation",
 		"Dataflow",
 		"DatasmithContent",
+		"DeadlockDynamicMenuMusicAddon",
+		"DeadlockDynamicMenuMusicReplacement",
 		"DeformerGraph",
 		"DumpGPUServices",
 		"EditorDataStorage",
@@ -30921,6 +30974,7 @@
 		"FacialAnimation",
 		"FastBuildController",
 		"Fracture",
+		"FrankWestWinMusic",
 		"FullBodyIK",
 		"GLTFExporter",
 		"GameplayAbilities",
@@ -30971,6 +31025,7 @@
 		"NFORDenoise",
 		"NNEDenoiser",
 		"NNERuntimeORT",
+		"NadzGPT",
 		"Niagara",
 		"NiagaraSimCaching",
 		"NullSourceCodeAccess",
@@ -30983,6 +31038,10 @@
 		"OnlineSubsystemUtils",
 		"OodleNetwork",
 		"PDML",
+		"PDTHMainThemeV1",
+		"PDTHMainThemeV1Replacement",
+		"PMO",
+		"PMOAlt",
 		"Paper2D",
 		"PerforceSourceControl",
 		"PixWinPlugin",
@@ -31029,6 +31088,7 @@
 		"UVEditor",
 		"UbaController",
 		"UdpMessaging",
+		"VALVePAYDAY",
 		"VariantManager",
 		"VariantManagerContent",
 		"VisualStudioCodeSourceCodeAccess",
