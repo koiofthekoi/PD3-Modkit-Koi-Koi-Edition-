@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Directed by Robert B. Weide Music Heist Failure Replacement",
+	"Description": "Replaces the heist failure music with \"Frolic\" (aka the \"Directed by Robert B. Weide\" meme music) from Curb your Enthusiasm",
+	"Category": "Other",
+	"CreatedBy": "Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/user/koikoi",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.7"
+		}
+	],
+	"ModAuthors": [],
+	"ModPageURL": "https://modworkshop.net/mod/50113",
+	"EnabledByDefault": true,
+	"SemVersion": "1.0.0",
+	"ModEnvironment": "Client"
+}
