@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
+	"VersionName": "1.0.1",
 	"FriendlyName": "Deadlock Hideout Menu Music (Dynamic Addon)",
 	"Description": "Jukebox addon that adds DYNAMIC music from Deadlock's hideout",
 	"Category": "Modding",
@@ -24,7 +24,7 @@
 	"ModAuthors": [],
 	"ModPageURL": "https://modworkshop.net/mod/60416",
 	"EnabledByDefault": true,
-	"SemVersion": "1.0.0",
+	"SemVersion": "1.0.1",
 	"ModEnvironment": "Client",
 	"ModLoaderVersion": "EA_0.1.7",
 	"RequiredOnRemote": false
