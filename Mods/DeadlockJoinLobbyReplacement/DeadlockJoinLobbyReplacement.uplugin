@@ -1,12 +1,12 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
-	"FriendlyName": "Deadlock Server Found Replacement",
+	"VersionName": "1.0.1",
+	"FriendlyName": "Deadlock Server Found SFX Replacement",
 	"Description": "Replaces the Server Found SFX with that of Deadlock's \"Title Screen to Hideout\" jingle",
 	"Category": "Modding",
 	"CreatedBy": "Koi Koi",
-	"CreatedByURL": "",
+	"CreatedByURL": "https://modworkshop.net/user/koikoi",
 	"DocsURL": "",
 	"MarketplaceURL": "",
 	"SupportURL": "",
@@ -22,9 +22,9 @@
 		}
 	],
 	"ModAuthors": [],
-	"ModPageURL": "",
+	"ModPageURL": "https://modworkshop.net/mod/60457",
 	"EnabledByDefault": true,
-	"SemVersion": "1.0.0",
+	"SemVersion": "1.0.1",
 	"ModEnvironment": "Client",
 	"ModLoaderVersion": "EA_0.1.7",
 	"RequiredOnRemote": false
