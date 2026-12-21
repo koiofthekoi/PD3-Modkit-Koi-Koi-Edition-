@@ -1,12 +1,12 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
-	"FriendlyName": "\"DELTARUNE - Air Waves\" as Heist Track",
-	"Description": "",
-	"Category": "Other",
-	"CreatedBy": "",
-	"CreatedByURL": "",
+	"VersionName": "1.1.0",
+	"FriendlyName": "\"DELTARUNE - Air Waves\" Heist Track",
+	"Description": "Adds \"Air Waves\" from DELTARUNE to Heist Jukebox",
+	"Category": "Modding",
+	"CreatedBy": "Koi Koi",
+	"CreatedByURL": "https://modworkshop.net/user/koikoi",
 	"DocsURL": "",
 	"MarketplaceURL": "",
 	"SupportURL": "",
@@ -27,8 +27,10 @@
 		}
 	],
 	"ModAuthors": [],
-	"ModPageURL": "",
+	"ModPageURL": "https://modworkshop.net/mod/53369",
 	"EnabledByDefault": true,
-	"SemVersion": "1.0.0",
-	"ModEnvironment": "Client"
+	"SemVersion": "1.1.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.7",
+	"RequiredOnRemote": false
 }
